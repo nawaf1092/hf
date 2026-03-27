@@ -1,0 +1,3 @@
+packages:
+  "framer-motion": "For smooth page transitions and micro-interactions"
+  "lucide-react": "Clean, modern icons for the UI"
